@@ -1,0 +1,7 @@
+{
+  "name": "Maths Mitra AI",
+  "description": "A smart AI study companion for students in Classes 6-10. Get step-by-step explanations, concept breakdowns, and exam tips for math problems using Gemini 3.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
